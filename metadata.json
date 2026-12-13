@@ -1,0 +1,6 @@
+{
+  "name": "Snake Touch",
+  "description": "An arcade snake game built specifically for touchscreen controls with swipe, virtual joystick, tap zones, power-ups, custom skins, and vibrant neon visuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
